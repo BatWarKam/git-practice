@@ -1,0 +1,1 @@
+print('prevet suka')
