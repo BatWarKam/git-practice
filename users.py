@@ -1,1 +1,1 @@
-print("User registered")
+print("User registered and authentificated")
